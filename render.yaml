@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: alcovia-assistant
+    runtime: python
+    plan: free
+    buildCommand: "true"
+    startCommand: "python -c 'import os; from server import Handler, ThreadingHTTPServer; ThreadingHTTPServer((\"0.0.0.0\", int(os.environ.get(\"PORT\", 10000))), Handler).serve_forever()'"
