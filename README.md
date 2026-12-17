@@ -4,6 +4,10 @@ An HTTP service that sits between Alcovia's AI assistant and its student data. I
 
 Priorities, in order: never leak data to the wrong person, never present a guess as a fact, never perform an action that shouldn't happen.
 
+## Live URL - https://alcovia-assistant.onrender.com
+
+## or
+
 ## Quick start
 
 Requires Python 3.8+ and nothing else (standard library only).
